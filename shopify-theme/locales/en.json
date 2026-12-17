@@ -1,0 +1,19 @@
+{
+  "general": {
+    "cart": {
+      "title": "Your Shopping Bag",
+      "empty": "Your bag is currently empty.",
+      "subtotal": "Subtotal",
+      "checkout": "Proceed to Checkout",
+      "add": "Add to Bag",
+      "added": "added to your bag",
+      "remove": "Remove",
+      "free_shipping_unlocked": "You unlocked Free Express Shipping!",
+      "free_shipping_remaining": "Add {{ amount }} more for Free Shipping"
+    },
+    "accessibility": {
+      "skip_to_content": "Skip to main content",
+      "close": "Close"
+    }
+  }
+}

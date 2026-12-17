@@ -1,0 +1,62 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "NOVEL HAIR CARE 3D Luxury",
+    "theme_version": "1.0.0",
+    "theme_author": "NOVEL HAIR CARE Studio",
+    "theme_documentation_url": "https://github.com/AND1Ventu/NOVEL-HC",
+    "theme_support_url": "https://github.com/AND1Ventu/NOVEL-HC"
+  },
+  {
+    "name": "Palette Colori NOVEL",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_bg",
+        "label": "Sfondo Ossidiana",
+        "default": "#050403"
+      },
+      {
+        "type": "color",
+        "id": "color_surface",
+        "label": "Superficie Lacca Espresso",
+        "default": "#1D0E07"
+      },
+      {
+        "type": "color",
+        "id": "color_gold",
+        "label": "Oro Fuso Primario",
+        "default": "#D8A866"
+      },
+      {
+        "type": "color",
+        "id": "color_champagne",
+        "label": "Champagne Shimmer",
+        "default": "#E8BC87"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Testo Avorio",
+        "default": "#FFF6E5"
+      }
+    ]
+  },
+  {
+    "name": "Carrello & Spedizione",
+    "settings": [
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Soglia Spedizione Gratuita (€)",
+        "default": 49
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_3d_animations",
+        "label": "Abilita animazioni 3D fluide (60fps)",
+        "default": true
+      }
+    ]
+  }
+]

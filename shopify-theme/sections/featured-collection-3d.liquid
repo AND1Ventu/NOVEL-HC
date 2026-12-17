@@ -1,0 +1,67 @@
+<section class="section" id="collezione" aria-labelledby="collection-heading">
+  <div class="container">
+    <div class="category-divider reveal">
+      <span></span>
+      <h2 class="category-divider__title" id="collection-heading">{{ section.settings.title }}</h2>
+      <span></span>
+    </div>
+
+    {% if section.settings.subtitle != blank %}
+      <p class="section-subtitle section-subtitle--center reveal">{{ section.settings.subtitle }}</p>
+    {% endif %}
+
+    {% assign featured_collection = collections[section.settings.collection] %}
+    <div class="product-deck" id="product-deck">
+      {% if featured_collection != blank and featured_collection.products_count > 0 %}
+        {% for product in featured_collection.products limit: section.settings.products_to_show %}
+          {% render 'product-card-3d', product: product, index: forloop.index %}
+        {% endfor %}
+      {% else %}
+        <!-- Default showcase cards until a Shopify Collection is linked in Theme Editor -->
+        {% assign demo_names = 'SHAMPOO,BALSAMO,MASCHERA CAPELLI,OLIO CAPELLI' | split: ',' %}
+        {% assign demo_tags = 'Nutrizione profonda e brillantezza,Disciplina setosità e lucentezza,Ripara idrata e rinforza,Nutriente e illuminante' | split: ',' %}
+        {% assign demo_prices = '€34,00,€36,00,€48,00,€52,00' | split: ',' %}
+        {% assign demo_imgs = 'shampoo.webp,balsamo.webp,maschera.webp,olio.webp' | split: ',' %}
+        {% for name in demo_names %}
+          {% assign idx = forloop.index0 %}
+          <article class="product-card reveal">
+            <div class="product-card__stage" data-tilt-stage>
+              <div class="product-card__top-bar">
+                <span class="step-tag">Passo 0{{ forloop.index }}</span>
+                <button class="btn-3d-spin" data-spin-btn type="button">3D</button>
+              </div>
+              <div class="product-card__rotator" data-tilt-rotator>
+                <img src="{{ demo_imgs[idx] | asset_url }}" alt="NOVEL {{ name }}" class="product-card__img" loading="lazy" />
+                <div class="product-card__glare" data-tilt-glare aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta">
+                <h3 class="product-card__name">{{ name }}</h3>
+                <span class="product-card__price">{{ demo_prices[idx] }}</span>
+              </div>
+              <p class="product-card__tagline">{{ demo_tags[idx] }}</p>
+              <span class="product-card__volume">Made in Italy</span>
+              <div class="product-card__actions">
+                <a href="{{ routes.all_products_collection_url }}" class="btn btn--pill-gold btn--sm">Scopri</a>
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collezione 3D Categorie",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Titolo Sezione", "default": "LE NOSTRE CATEGORIE" },
+    { "type": "text", "id": "subtitle", "label": "Sottotitolo", "default": "Trascina o passa il cursore su ogni formula per attivare la rotazione 3D e i riflessi dorati." },
+    { "type": "collection", "id": "collection", "label": "Collezione Shopify" },
+    { "type": "range", "id": "products_to_show", "label": "Numero Prodotti", "min": 2, "max": 8, "step": 1, "default": 4 }
+  ],
+  "presets": [{ "name": "Collezione 3D Categorie" }]
+}
+{% endschema %}

@@ -1,0 +1,42 @@
+<section class="section" id="contatti" aria-labelledby="prive-heading">
+  <div class="container">
+    <div class="prive-banner reveal">
+      <div>
+        <span class="eyebrow">{{ section.settings.eyebrow }}</span>
+        <h2 class="section-title" id="prive-heading">{{ section.settings.heading }}</h2>
+        <p class="section-subtitle">{{ section.settings.subtitle }}</p>
+      </div>
+
+      {% form 'customer', class: 'prive-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter,novel-prive" />
+        <label for="CustomerEmail" class="sr-only">Email</label>
+        <input
+          type="email"
+          name="contact[email]"
+          id="CustomerEmail"
+          class="prive-input"
+          placeholder="La tua email..."
+          required
+        />
+        <button type="submit" class="btn btn--pill-gold">Iscriviti</button>
+        {% if form.posted_successfully? %}
+          <p style="color: var(--champagne-shimmer); font-size: 0.84rem; margin-top: 0.5rem;">
+            ✦ Benvenuta nel NOVEL Privé Club!
+          </p>
+        {% endif %}
+      {% endform %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Newsletter Privé Club",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Occhiello", "default": "NOVEL Privé Club" },
+    { "type": "text", "id": "heading", "label": "Titolo", "default": "Ricevi il 10% sul Tuo Primo Rituale" },
+    { "type": "text", "id": "subtitle", "label": "Sottotitolo", "default": "Accesso anticipato alle edizioni limitate e spedizione gratuita da 49€." }
+  ],
+  "presets": [{ "name": "Newsletter Privé Club" }]
+}
+{% endschema %}

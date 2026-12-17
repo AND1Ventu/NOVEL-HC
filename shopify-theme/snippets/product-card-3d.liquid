@@ -1,0 +1,55 @@
+{% assign first_variant = product.selected_or_first_available_variant %}
+<article class="product-card reveal">
+  <div class="product-card__stage" data-tilt-stage>
+    <div class="product-card__top-bar">
+      <span class="step-tag">Passo 0{{ index }}</span>
+      <button class="btn-3d-spin" data-spin-btn type="button" aria-label="Attiva rotazione 3D">3D</button>
+    </div>
+    <div class="product-card__rotator" data-tilt-rotator>
+      <a href="{{ product.url }}" tabindex="-1">
+        {% if product.featured_image %}
+          <img
+            src="{{ product.featured_image | image_url: width: 900 }}"
+            alt="{{ product.featured_image.alt | default: product.title | escape }}"
+            class="product-card__img"
+            loading="lazy"
+          />
+        {% endif %}
+      </a>
+      <div class="product-card__glare" data-tilt-glare aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <div class="product-card__body">
+    <div class="product-card__meta">
+      <h3 class="product-card__name">
+        <a href="{{ product.url }}">{{ product.title }}</a>
+      </h3>
+      <span class="product-card__price">{{ product.price | money }}</span>
+    </div>
+    {% if product.metafields.novel.tagline != blank %}
+      <p class="product-card__tagline">{{ product.metafields.novel.tagline }}</p>
+    {% endif %}
+    <p class="product-card__desc">{{ product.description | strip_html | truncate: 110 }}</p>
+    <div class="product-card__actions">
+      <button
+        type="button"
+        class="btn btn--pill-gold btn--sm"
+        data-shopify-add="{{ first_variant.id }}"
+        {% unless first_variant.available %}disabled{% endunless %}
+      >
+        {% if first_variant.available %}
+          {{ 'general.cart.add' | t }}
+        {% else %}
+          Esaurito
+        {% endif %}
+      </button>
+      <a href="{{ product.url }}" class="btn-quickview" aria-label="Dettagli {{ product.title | escape }}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+      </a>
+    </div>
+  </div>
+</article>

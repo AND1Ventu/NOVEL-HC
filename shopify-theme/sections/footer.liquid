@@ -1,0 +1,67 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="{{ routes.root_url }}" class="footer-brand">
+          <img src="{{ 'lioness-crest.webp' | asset_url }}" alt="{{ shop.name }}" width="44" height="44" />
+          <div>
+            <span class="brand-lockup__wordmark" style="padding-left: 0; display: block;">{{ shop.name }}</span>
+            <span class="brand-lockup__sub" style="padding-left: 0;">Made in Italy</span>
+          </div>
+        </a>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--warm-sand-muted); max-width: 32ch;">
+          {{ section.settings.about_text }}
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Shop</h3>
+        <ul class="footer-links">
+          {% if section.settings.shop_menu != blank %}
+            {% for link in linklists[section.settings.shop_menu].links %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          {% else %}
+            <li><a href="{{ routes.all_products_collection_url }}">Tutti i Prodotti</a></li>
+            <li><a href="#collezione">Shampoo &amp; Balsamo</a></li>
+            <li><a href="#collezione">Maschera &amp; Olio</a></li>
+          {% endif %}
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Esperienza</h3>
+        <ul class="footer-links">
+          <li><a href="#rituale">Il Rituale in 4 Passi</a></li>
+          <li><a href="#diagnosi">Diagnosi Capelli</a></li>
+          <li><a href="#alchimia">Chi Siamo</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Assistenza 24/7</h3>
+        <ul class="footer-links">
+          <li>Spedizione gratuita da {{ settings.free_shipping_threshold | default: 49 }}€</li>
+          <li>Pagamenti Sicuri SSL</li>
+          <li>{{ section.settings.support_email }}</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {{ 'now' | date: '%Y' }} {{ shop.name }}. Tutti i diritti riservati.</span>
+      <span>Made in Italy ✦</span>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer NOVEL",
+  "settings": [
+    { "type": "textarea", "id": "about_text", "label": "Descrizione Brand", "default": "Beauty begins with you. Capelli luminosi, forti e irresistibili." },
+    { "type": "link_list", "id": "shop_menu", "label": "Menu Shop" },
+    { "type": "text", "id": "support_email", "label": "Email Assistenza", "default": "concierge@novelhaircare.it" }
+  ]
+}
+{% endschema %}

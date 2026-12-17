@@ -1,0 +1,73 @@
+{
+  "sections": {
+    "hero_3d_silk": {
+      "type": "hero-3d-silk",
+      "settings": {
+        "brand_wordmark": "NOVEL",
+        "brand_sub": "HAIR CARE",
+        "heading": "BEAUTY BEGINS WITH YOU",
+        "tagline": "Capelli luminosi, forti e irresistibili.",
+        "description": "Bellezza, forza, luminosità in ogni ciocca. Alta cosmesi capillare Made in Italy con oro liquido, cheratina biomimetica e seta vegetale.",
+        "cta_label": "Scopri la Collezione",
+        "cta_link": "#collezione",
+        "secondary_cta_label": "Trova il Tuo Rituale",
+        "secondary_cta_link": "#diagnosi"
+      }
+    },
+    "featured_collection_3d": {
+      "type": "featured-collection-3d",
+      "settings": {
+        "title": "LE NOSTRE CATEGORIE",
+        "subtitle": "Trascina o passa il cursore su ogni formula per attivare la rotazione 3D e i riflessi dorati.",
+        "products_to_show": 4
+      }
+    },
+    "ritual_3d_carousel": {
+      "type": "ritual-3d-carousel",
+      "settings": {
+        "eyebrow": "Esperienza da Salone a Casa",
+        "heading": "Il Rituale NOVEL in 4 Passi",
+        "bundle_title": "Il Rituale Completo (4 Prodotti)",
+        "bundle_price": "€144,50",
+        "bundle_compare": "€170,00"
+      }
+    },
+    "hair_diagnosis_quiz": {
+      "type": "hair-diagnosis-quiz",
+      "settings": {
+        "eyebrow": "Consulenza Personalizzata",
+        "heading": "Trova il Tuo Rituale su Misura"
+      }
+    },
+    "brand_alchemy": {
+      "type": "brand-alchemy",
+      "settings": {
+        "eyebrow": "Chi Siamo · L’Alchimia",
+        "heading": "La Forza della Leonessa in Ogni Goccia"
+      }
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "settings": {
+        "eyebrow": "Esperienze Reali · 4.9 / 5",
+        "heading": "Amato dai Saloni e dalle Clienti"
+      }
+    },
+    "newsletter_prive": {
+      "type": "newsletter-prive",
+      "settings": {
+        "eyebrow": "NOVEL Privé Club",
+        "heading": "Ricevi il 10% sul Tuo Primo Rituale"
+      }
+    }
+  },
+  "order": [
+    "hero_3d_silk",
+    "featured_collection_3d",
+    "ritual_3d_carousel",
+    "hair_diagnosis_quiz",
+    "brand_alchemy",
+    "testimonials",
+    "newsletter_prive"
+  ]
+}

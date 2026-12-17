@@ -1,0 +1,121 @@
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <div class="navbar__left">
+      <button
+        class="icon-btn mobile-menu-btn"
+        id="open-mobile-nav-btn"
+        aria-label="Apri menu di navigazione"
+        aria-expanded="false"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="15" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="navbar__links" aria-label="Navigazione sinistra">
+        {% if section.settings.left_menu != blank %}
+          {% for link in linklists[section.settings.left_menu].links %}
+            <a href="{{ link.url }}" class="navbar__link{% if link.active %} is-active{% endif %}">
+              {{ link.title }}
+            </a>
+          {% endfor %}
+        {% else %}
+          <a href="{{ routes.root_url }}" class="navbar__link is-active">Home</a>
+          <a href="#collezione" class="navbar__link">Shop ▾</a>
+          <a href="#alchimia" class="navbar__link">Chi siamo</a>
+        {% endif %}
+      </nav>
+    </div>
+
+    <a href="{{ routes.root_url }}" class="navbar__center-brand" aria-label="{{ shop.name }}">
+      {% if section.settings.logo != blank %}
+        <img src="{{ section.settings.logo | image_url: width: 80 }}" alt="{{ shop.name }}" class="navbar__crest-mini" width="32" height="32" />
+      {% else %}
+        <img src="{{ 'lioness-crest.webp' | asset_url }}" alt="{{ shop.name }}" class="navbar__crest-mini" width="32" height="32" />
+      {% endif %}
+      <span class="brand-lockup__wordmark">{{ section.settings.wordmark | default: 'NOVEL' }}</span>
+    </a>
+
+    <div class="navbar__actions">
+      <nav class="navbar__links navbar__links--right" aria-label="Navigazione destra">
+        {% if section.settings.right_menu != blank %}
+          {% for link in linklists[section.settings.right_menu].links %}
+            <a href="{{ link.url }}" class="navbar__link">{{ link.title }}</a>
+          {% endfor %}
+        {% else %}
+          <a href="#rituale" class="navbar__link">I nostri prodotti</a>
+          <a href="#contatti" class="navbar__link">Contatti</a>
+        {% endif %}
+      </nav>
+
+      <a href="{{ routes.search_url }}" class="header-icon-link" aria-label="Cerca">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+      </a>
+
+      <a href="{{ routes.account_url }}" class="header-icon-link header-icon-link--hide-sm" aria-label="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+          <circle cx="12" cy="7" r="4" />
+        </svg>
+      </a>
+
+      <button class="header-cart-btn" id="open-cart-btn" aria-label="Apri carrello">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="9" cy="21" r="1.4" />
+          <circle cx="19" cy="21" r="1.4" />
+          <path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h9.2a2 2 0 0 0 1.9-1.5L22 7H6" />
+        </svg>
+        <span class="cart-badge" id="nav-cart-count">{{ cart.item_count }}</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<aside class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+  <div style="display: flex; align-items: center; justify-content: space-between;">
+    <span class="brand-lockup__wordmark" style="font-size: 1.15rem; padding-left: 0;">{{ section.settings.wordmark | default: 'NOVEL' }}</span>
+    <button class="icon-btn" id="close-mobile-nav-btn" aria-label="Chiudi menu">✕</button>
+  </div>
+  <nav class="mobile-nav__links">
+    <a href="{{ routes.root_url }}" class="mobile-nav-link">Home</a>
+    <a href="#collezione" class="mobile-nav-link">Shop · Categorie</a>
+    <a href="#rituale" class="mobile-nav-link">Il Rituale in 4 Passi</a>
+    <a href="#diagnosi" class="mobile-nav-link">Diagnosi Capelli</a>
+    <a href="#alchimia" class="mobile-nav-link">Chi Siamo</a>
+    <a href="#contatti" class="mobile-nav-link">Contatti</a>
+  </nav>
+</aside>
+
+{% schema %}
+{
+  "name": "Header NOVEL",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Emblema Logo"
+    },
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Nome Brand",
+      "default": "NOVEL"
+    },
+    {
+      "type": "link_list",
+      "id": "left_menu",
+      "label": "Menu Sinistra"
+    },
+    {
+      "type": "link_list",
+      "id": "right_menu",
+      "label": "Menu Destra"
+    }
+  ]
+}
+{% endschema %}

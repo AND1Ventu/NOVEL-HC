@@ -1,0 +1,47 @@
+<section class="section" id="diagnosi" aria-labelledby="quiz-heading">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="section-title" id="quiz-heading">{{ section.settings.heading }}</h2>
+      <p class="section-subtitle">
+        Due scelte rapide per scoprire la combinazione NOVEL perfetta per i tuoi capelli.
+      </p>
+    </div>
+
+    <div
+      class="quiz-shell reveal"
+      id="quiz-shell"
+      data-img-shampoo="{{ 'shampoo.webp' | asset_url }}"
+      data-img-balsamo="{{ 'balsamo.webp' | asset_url }}"
+      data-img-maschera="{{ 'maschera.webp' | asset_url }}"
+      data-img-olio="{{ 'olio.webp' | asset_url }}"
+      data-variant-shampoo="{{ section.settings.shampoo_product.selected_or_first_available_variant.id }}"
+      data-variant-balsamo="{{ section.settings.balsamo_product.selected_or_first_available_variant.id }}"
+      data-variant-maschera="{{ section.settings.maschera_product.selected_or_first_available_variant.id }}"
+      data-variant-olio="{{ section.settings.olio_product.selected_or_first_available_variant.id }}"
+    >
+      <div class="quiz-progress">
+        <div class="quiz-progress__bar">
+          <div class="quiz-progress__fill" id="quiz-progress-fill"></div>
+        </div>
+        <span class="quiz-progress__text" id="quiz-progress-text">Passo 1 di 2</span>
+      </div>
+      <div id="quiz-stage"></div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Diagnosi Capelli Quiz",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Occhiello", "default": "Consulenza Personalizzata" },
+    { "type": "text", "id": "heading", "label": "Titolo", "default": "Trova il Tuo Rituale su Misura" },
+    { "type": "product", "id": "shampoo_product", "label": "Prodotto Shampoo" },
+    { "type": "product", "id": "balsamo_product", "label": "Prodotto Balsamo" },
+    { "type": "product", "id": "maschera_product", "label": "Prodotto Maschera" },
+    { "type": "product", "id": "olio_product", "label": "Prodotto Olio" }
+  ],
+  "presets": [{ "name": "Diagnosi Capelli Quiz" }]
+}
+{% endschema %}

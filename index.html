@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050403" />
+  <title>NOVEL HAIR CARE — Beauty Begins With You | Alta Cosmesi Capillare</title>
+  <meta
+    name="description"
+    content="NOVEL HAIR CARE: capelli luminosi, forti e irresistibili. Scopri Shampoo, Balsamo, Maschera Capelli e Olio Illuminante Made in Italy. Spedizione gratuita da 49€."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44'%3E%3Crect width='64' height='44' rx='10' fill='%23050403'/%3E%3Cpath fill='%23d8a866' d='M10 32L5 13l16 10L32 7l11 16 16-10-5 19H10zm2 4h40v3H12v-3z'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       Shopify Section: Announcement Bar
+       ==================================================================== -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="1" y="4" width="14" height="12" rx="1.5" />
+          <path d="M15 8h4l3 4v4h-7V8z" />
+          <circle cx="5.5" cy="18.5" r="2" />
+          <circle cx="18.5" cy="18.5" r="2" />
+        </svg>
+        <span>Spedizione gratuita da 49€</span>
+      </div>
+
+      <div class="announcement-bar__right">
+        <div class="announcement-bar__item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <rect x="4" y="11" width="16" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+          </svg>
+          <span>Pagamenti sicuri</span>
+        </div>
+        <div class="announcement-bar__item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z" />
+          </svg>
+          <span>Assistenza dedicata</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       Shopify Section: Sticky Luxury Header
+       ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <div class="navbar__left">
+        <button
+          class="icon-btn mobile-menu-btn"
+          id="open-mobile-nav-btn"
+          aria-label="Apri menu di navigazione"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="15" y2="17" />
+          </svg>
+        </button>
+
+        <nav class="navbar__links" aria-label="Navigazione sinistra">
+          <a href="#top" class="navbar__link is-active">Home</a>
+          <a href="#collezione" class="navbar__link">Shop ▾</a>
+          <a href="#alchimia" class="navbar__link">Chi siamo</a>
+        </nav>
+      </div>
+
+      <!-- Compact scrolled brand wordmark (Hero displays the monumental Lioness + NOVEL lockup) -->
+      <a href="#top" class="navbar__center-brand" id="navbar-center-brand" aria-label="NOVEL HAIR CARE Home">
+        <img src="./assets/images/lioness-crest.webp" alt="" class="navbar__crest-mini" width="32" height="32" />
+        <span class="brand-lockup__wordmark">NOVEL</span>
+      </a>
+
+      <div class="navbar__actions">
+        <nav class="navbar__links navbar__links--right" aria-label="Navigazione destra">
+          <a href="#rituale" class="navbar__link">I nostri prodotti</a>
+          <a href="#contatti" class="navbar__link">Contatti</a>
+        </nav>
+
+        <a href="#collezione" class="header-icon-link" aria-label="Cerca prodotti">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </a>
+
+        <a href="#diagnosi" class="header-icon-link header-icon-link--hide-sm" aria-label="Diagnosi e profilo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </a>
+
+        <button class="header-cart-btn" id="open-cart-btn" aria-label="Apri carrello">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="9" cy="21" r="1.4" />
+            <circle cx="19" cy="21" r="1.4" />
+            <path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h9.2a2 2 0 0 0 1.9-1.5L22 7H6" />
+          </svg>
+          <span class="cart-badge" id="nav-cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         Shopify Section: Hero 3D Silk & Molten Gold (Inspired by Reference)
+         ==================================================================== -->
+    <section class="hero" id="hero-section" aria-label="NOVEL HAIR CARE Hero 3D">
+      <!-- 3D Depth Black Silk & Molten Gold Satin Backdrop -->
+      <div class="hero__backdrop-stage" aria-hidden="true">
+        <div class="hero__lioness-plane" id="hero-lioness-plane">
+          <img
+            src="./assets/images/silk-hero-bg.webp"
+            alt=""
+            class="hero__silk-img"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <!-- Locked 60fps 3D Projected Golden Ribbons & Stardust (pointer-events: none) -->
+      <div class="hero__canvas-wrap" aria-hidden="true">
+        <canvas id="hero-3d-canvas"></canvas>
+      </div>
+
+      <div class="container hero__container">
+        <!-- Monumental Centered Golden Lioness Emblem + NOVEL HAIR CARE Lockup -->
+        <div class="hero__brand-crest" id="hero-brand-crest">
+          <img
+            src="./assets/images/lioness-crest.webp"
+            alt="Emblema Leonessa Dorata NOVEL HAIR CARE"
+            class="hero__crest-emblem"
+            width="160"
+            height="160"
+            fetchpriority="high"
+          />
+          <div class="hero__wordmark-wrap">
+            <span class="hero__wordmark">NOVEL</span>
+            <div class="hero__wordmark-sub">
+              <span></span>
+              <span>HAIR CARE</span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Split Editorial Copy (Left) + Seamless Ultra-HD 3D Bottle Stage (Right) -->
+        <div class="hero__grid">
+          <div class="hero__content">
+            <h1 class="hero__title">BEAUTY BEGINS WITH YOU</h1>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <p class="hero__tagline">Capelli luminosi, forti e irresistibili.</p>
+            <p class="hero__desc">
+              Bellezza, forza, luminosità in ogni ciocca. Alta cosmesi capillare Made in Italy
+              con oro liquido, cheratina biomimetica e seta vegetale.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#collezione" class="btn btn--pill-gold" id="hero-cta-collection">
+                <span>Scopri la Collezione</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#diagnosi" class="btn btn--pill-outline" id="hero-cta-quiz">
+                Trova il Tuo Rituale
+              </a>
+            </div>
+          </div>
+
+          <!-- Ultra-HD 3D Interactive Product Showcase (Zero Box Clutter!) -->
+          <div class="hero__stage-ui">
+            <div class="hero-hd-stage" id="hero-hd-stage" aria-label="Esposizione 3D Ultra-HD dei prodotti NOVEL">
+              <div class="hero-hd-orbit" id="hero-hd-orbit">
+                <div class="hero-hd-showcase" id="hero-hd-showcase">
+                  <img
+                    src="./assets/images/hero-collection-hd.webp"
+                    alt="NOVEL HAIR CARE Collezione Completa — Shampoo, Maschera, Olio e Balsamo"
+                    class="hero-hd-showcase__img"
+                    id="hero-main-img"
+                    width="1280"
+                    height="960"
+                    fetchpriority="high"
+                  />
+                  <div class="hero-hd-showcase__glare" id="hero-glare" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__stage-controls">
+              <div class="stage-switcher" role="group" aria-label="Visualizza prodotto in 3D Ultra-HD">
+                <button class="stage-pill is-active" data-focus="all" id="focus-all">Collezione</button>
+                <button class="stage-pill" data-focus="shampoo" id="focus-shampoo">Shampoo</button>
+                <button class="stage-pill" data-focus="maschera" id="focus-maschera">Maschera</button>
+                <button class="stage-pill" data-focus="olio" id="focus-olio">Olio</button>
+                <button class="stage-pill" data-focus="balsamo" id="focus-balsamo">Balsamo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Hero 4-Column Trust Bar (Exact Reference Structure) -->
+      <div class="hero-trust-bar">
+        <div class="container hero-trust-bar__grid">
+          <div class="hero-trust-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+              <polygon points="6 3 18 3 22 9 12 21 2 9 6 3" />
+              <line x1="2" y1="9" x2="22" y2="9" />
+              <polyline points="12 21 8.5 9 12 3 15.5 9 12 21" />
+            </svg>
+            <span>Qualità Premium</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+              <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75" />
+            </svg>
+            <span>Ingredienti Naturali</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+              <rect x="4" y="10" width="16" height="11" rx="2" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+              <circle cx="12" cy="15.5" r="1.2" />
+            </svg>
+            <span>Acquisti Sicuri</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+              <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+              <rect x="2" y="13" width="4" height="6" rx="1.5" />
+              <rect x="18" y="13" width="4" height="6" rx="1.5" />
+              <path d="M18 19a4 4 0 0 1-4 4h-2" />
+            </svg>
+            <span>Assistenza 24/7</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Le Nostre Categorie — 3D Rotating Product Collection
+         ==================================================================== -->
+    <section class="section" id="collezione" aria-labelledby="collection-heading">
+      <div class="container">
+        <div class="category-divider reveal">
+          <span></span>
+          <h2 class="category-divider__title" id="collection-heading">LE NOSTRE CATEGORIE</h2>
+          <span></span>
+        </div>
+
+        <p class="section-subtitle section-subtitle--center reveal">
+          Trascina o passa il cursore su ogni formula per attivare la rotazione 3D e i riflessi dorati.
+        </p>
+
+        <div class="collection-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filtra per categoria">
+            <button class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all" id="filter-all">
+              Tutti (4)
+            </button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="detersione" id="filter-detersione">
+              Shampoo &amp; Balsamo
+            </button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="trattamento" id="filter-trattamento">
+              Maschera
+            </button>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="finish" id="filter-finish">
+              Olio Elisir
+            </button>
+          </div>
+
+          <div class="swipe-controls">
+            <span class="swipe-hint-label">Scorri</span>
+            <button class="circle-nav-btn" id="deck-prev-btn" aria-label="Prodotto precedente">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="circle-nav-btn" id="deck-next-btn" aria-label="Prodotto successivo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-deck" id="product-deck" aria-live="polite"></div>
+        <div class="deck-dots" id="product-deck-dots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Il Rituale in 4 Passi — 3D Cylindrical Carousel
+         ==================================================================== -->
+    <section class="section ritual-section" id="rituale" aria-labelledby="ritual-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Esperienza da Salone a Casa</span>
+          <h2 class="section-title" id="ritual-heading">Il Rituale NOVEL in 4 Passi</h2>
+          <p class="section-subtitle">
+            Scorri o ruota con un gesto la giostra 3D per seguire la sequenza completa di trasformazione.
+          </p>
+        </div>
+
+        <div class="ritual-layout">
+          <div class="reveal">
+            <div
+              class="ritual-3d-viewport"
+              id="ritual-3d-viewport"
+              aria-label="Carosello 3D dei 4 passi del rituale NOVEL"
+            >
+              <div class="ritual-3d-floor" aria-hidden="true"></div>
+              <div class="ritual-3d-ring" id="ritual-3d-ring">
+                <figure class="ritual-3d-slide" data-step="0">
+                  <img src="./assets/images/shampoo.webp" alt="Passo 01 — NOVEL Shampoo" loading="lazy" />
+                </figure>
+                <figure class="ritual-3d-slide" data-step="1">
+                  <img src="./assets/images/balsamo.webp" alt="Passo 02 — NOVEL Balsamo" loading="lazy" />
+                </figure>
+                <figure class="ritual-3d-slide" data-step="2">
+                  <img src="./assets/images/maschera.webp" alt="Passo 03 — NOVEL Maschera Capelli" loading="lazy" />
+                </figure>
+                <figure class="ritual-3d-slide" data-step="3">
+                  <img src="./assets/images/olio.webp" alt="Passo 04 — NOVEL Olio Capelli" loading="lazy" />
+                </figure>
+              </div>
+            </div>
+
+            <div class="ritual-3d-nav">
+              <button class="circle-nav-btn" id="ritual-prev-btn" aria-label="Passo precedente">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <div class="ritual-step-pills" role="tablist" aria-label="Passi del rituale">
+                <button class="ritual-pill is-active" data-step="0" id="ritual-pill-0">01</button>
+                <button class="ritual-pill" data-step="1" id="ritual-pill-1">02</button>
+                <button class="ritual-pill" data-step="2" id="ritual-pill-2">03</button>
+                <button class="ritual-pill" data-step="3" id="ritual-pill-3">04</button>
+              </div>
+              <button class="circle-nav-btn" id="ritual-next-btn" aria-label="Passo successivo">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="ritual-steps-list" id="ritual-steps-list">
+              <button class="ritual-step-item is-active" data-step="0" id="ritual-step-0">
+                <span class="ritual-step-num">01</span>
+                <div>
+                  <div class="ritual-step-title">Shampoo · Detersione Dorata</div>
+                  <p class="ritual-step-text">Purifica delicatamente cute e lunghezze risvegliando la brillantezza naturale.</p>
+                </div>
+                <span class="ritual-step-time">2 min</span>
+              </button>
+
+              <button class="ritual-step-item" data-step="1" id="ritual-step-1">
+                <span class="ritual-step-num">02</span>
+                <div>
+                  <div class="ritual-step-title">Balsamo · Setosità Istantanea</div>
+                  <p class="ritual-step-text">Sigilla le cuticole ed elimina il crespo per una pettinabilità fluida senza peso.</p>
+                </div>
+                <span class="ritual-step-time">3 min</span>
+              </button>
+
+              <button class="ritual-step-item" data-step="2" id="ritual-step-2">
+                <span class="ritual-step-num">03</span>
+                <div>
+                  <div class="ritual-step-title">Maschera · Riparazione Profonda</div>
+                  <p class="ritual-step-text">Impacco ristrutturante intensivo alla cheratina biomimetica per capelli rinati.</p>
+                </div>
+                <span class="ritual-step-time">5–10 min</span>
+              </button>
+
+              <button class="ritual-step-item" data-step="3" id="ritual-step-3">
+                <span class="ritual-step-num">04</span>
+                <div>
+                  <div class="ritual-step-title">Olio Capelli · Luce a Specchio</div>
+                  <p class="ritual-step-text">Termoprotettore 230°C dal tocco asciutto per una lucentezza regale.</p>
+                </div>
+                <span class="ritual-step-time">Finish</span>
+              </button>
+            </div>
+
+            <div class="ritual-bundle">
+              <div>
+                <span class="ritual-bundle__label">Offerta Esclusiva · Spedizione Gratuita</span>
+                <h3 class="ritual-bundle__title">Il Rituale Completo (4 Prodotti)</h3>
+                <div class="ritual-bundle__prices">
+                  <span class="price-current">€144,50</span>
+                  <span class="price-compare">€170,00</span>
+                  <span class="price-save">-15%</span>
+                </div>
+              </div>
+              <button class="btn btn--pill-gold" id="add-bundle-btn">
+                Aggiungi il Rituale
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Diagnosi Capelli (Interactive Quiz)
+         ==================================================================== -->
+    <section class="section" id="diagnosi" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Consulenza Personalizzata</span>
+          <h2 class="section-title" id="quiz-heading">Trova il Tuo Rituale su Misura</h2>
+          <p class="section-subtitle">
+            Due scelte rapide per scoprire la combinazione NOVEL perfetta per i tuoi capelli.
+          </p>
+        </div>
+
+        <div class="quiz-shell reveal" id="quiz-shell">
+          <div class="quiz-progress">
+            <div class="quiz-progress__bar">
+              <div class="quiz-progress__fill" id="quiz-progress-fill"></div>
+            </div>
+            <span class="quiz-progress__text" id="quiz-progress-text">Passo 1 di 2</span>
+          </div>
+          <div id="quiz-stage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Chi Siamo & L'Alchimia Dorata (3D Portrait)
+         ==================================================================== -->
+    <section class="section" id="alchimia" aria-labelledby="alchemy-heading">
+      <div class="container">
+        <div class="alchemy-grid">
+          <div class="lioness-3d-frame reveal" id="lioness-3d-frame">
+            <div class="lioness-3d-card" id="lioness-3d-card">
+              <img
+                src="./assets/images/lioness-hero.webp"
+                alt="La Leonessa Dorata — Simbolo di forza e luminosità NOVEL HAIR CARE"
+                loading="lazy"
+                width="1344"
+                height="756"
+              />
+              <div class="lioness-3d-glare" aria-hidden="true"></div>
+              <div class="lioness-3d-caption">
+                <span class="lioness-3d-caption__quote">“Forza indomabile, luce purissima.”</span>
+                <span class="lioness-3d-caption__tag">Spirito NOVEL · 3D</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow">Chi Siamo · L’Alchimia</span>
+            <h2 class="section-title" id="alchemy-heading">La Forza della Leonessa in Ogni Goccia</h2>
+            <p class="section-subtitle">
+              Ispirata alla maestosità di una chioma radiosa e invincibile, ogni formula NOVEL nasce
+              nei nostri laboratori italiani selezionando oli preziosi e attivi biomimetici.
+            </p>
+
+            <div class="clinical-stats" id="clinical-stats">
+              <div>
+                <div class="stat-item__value" data-count="94" data-prefix="+" data-suffix="%">+94%</div>
+                <p class="stat-item__label">Luminosità riflessa visibile dal primo lavaggio</p>
+              </div>
+              <div>
+                <div class="stat-item__value" data-count="87" data-prefix="-" data-suffix="%">-87%</div>
+                <p class="stat-item__label">Riduzione della rottura e delle doppie punte</p>
+              </div>
+              <div>
+                <div class="stat-item__value" data-count="72" data-prefix="" data-suffix="h">72h</div>
+                <p class="stat-item__label">Effetto seta anti-crespo anche con umidità elevata</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ingredients-strip reveal" aria-label="Ingredienti chiave NOVEL">
+          <article class="ingredient-card">
+            <svg class="ingredient-card__drop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.5C12 2.5 5.5 10 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10 12 2.5 12 2.5z" />
+            </svg>
+            <h3 class="ingredient-card__title">Olio di Argan Dorato</h3>
+            <p class="ingredient-card__desc">
+              Spremuto a freddo, ricco di Vitamina E e acidi grassi essenziali per nutrire senza appesantire.
+            </p>
+          </article>
+
+          <article class="ingredient-card">
+            <svg class="ingredient-card__drop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.5C12 2.5 5.5 10 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10 12 2.5 12 2.5z" />
+            </svg>
+            <h3 class="ingredient-card__title">Cheratina Biomimetica</h3>
+            <p class="ingredient-card__desc">
+              Ripara dall’interno le fibre sensibilizzate restituendo corpo, forza ed elasticità.
+            </p>
+          </article>
+
+          <article class="ingredient-card">
+            <svg class="ingredient-card__drop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.5C12 2.5 5.5 10 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10 12 2.5 12 2.5z" />
+            </svg>
+            <h3 class="ingredient-card__title">Proteine della Seta</h3>
+            <p class="ingredient-card__desc">
+              Avvolgono le cuticole in un velo impalpabile che moltiplica morbidezza e disciplina.
+            </p>
+          </article>
+
+          <article class="ingredient-card">
+            <svg class="ingredient-card__drop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2.5C12 2.5 5.5 10 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10 12 2.5 12 2.5z" />
+            </svg>
+            <h3 class="ingredient-card__title">Micro-Oro 24K</h3>
+            <p class="ingredient-card__desc">
+              Particelle foto-riflettenti che catturano la luce naturale regalando un effetto specchio immediato.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Recensioni Verificate
+         ==================================================================== -->
+    <section class="section" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Esperienze Reali · 4.9 / 5</span>
+          <h2 class="section-title" id="reviews-heading">Amato dai Saloni e dalle Clienti</h2>
+        </div>
+
+        <div class="reviews-track reveal">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stelle su 5">★★★★★</div>
+            <p class="review-quote">
+              “La Maschera Capelli ha trasformato le mie punte decolorate in due sole applicazioni. Profumazione paradisiaca e luce pazzesca.”
+            </p>
+            <div class="review-author">
+              <span class="review-author__name">Chiara M. · Milano</span>
+              <span class="review-author__product">Maschera Capelli</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stelle su 5">★★★★★</div>
+            <p class="review-quote">
+              “Uso l’Olio Capelli prima della piega in salone: non appesantisce mai nemmeno i capelli sottili e lascia una brillantezza oro puro.”
+            </p>
+            <div class="review-author">
+              <span class="review-author__name">Lorenzo R. · Hair Stylist, Roma</span>
+              <span class="review-author__product">Olio Capelli</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 stelle su 5">★★★★★</div>
+            <p class="review-quote">
+              “Ho preso il Rituale Completo: tra Shampoo e Balsamo i capelli restano disciplinati e setosi per tre giorni interi senza crespo.”
+            </p>
+            <div class="review-author">
+              <span class="review-author__name">Elena V. · Firenze</span>
+              <span class="review-author__product">Rituale Completo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Shopify Section: Club Privé Newsletter & Contatti
+         ==================================================================== -->
+    <section class="section" id="contatti" aria-labelledby="prive-heading">
+      <div class="container">
+        <div class="prive-banner reveal">
+          <div>
+            <span class="eyebrow">NOVEL Privé Club</span>
+            <h2 class="section-title" id="prive-heading">Ricevi il 10% sul Tuo Primo Rituale</h2>
+            <p class="section-subtitle">
+              Accesso anticipato alle edizioni limitate, consigli dai nostri hairstylist e spedizione gratuita da 49€.
+            </p>
+          </div>
+          <form class="prive-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Indirizzo email</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              class="prive-input"
+              placeholder="La tua email..."
+              required
+            />
+            <button type="submit" class="btn btn--pill-gold" id="newsletter-submit-btn">Iscriviti</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Shopify Section: Footer
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="footer-brand">
+            <img src="./assets/images/lioness-crest.webp" alt="" width="44" height="44" />
+            <div>
+              <span class="brand-lockup__wordmark" style="padding-left: 0; display: block;">NOVEL</span>
+              <span class="brand-lockup__sub" style="padding-left: 0;">Hair Care · Made in Italy</span>
+            </div>
+          </a>
+          <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--warm-sand-muted); max-width: 32ch;">
+            Beauty begins with you. Capelli luminosi, forti e irresistibili con la nostra alta cosmesi capillare.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Shop</h3>
+          <ul class="footer-links">
+            <li><a href="#collezione">Shampoo Nutriente</a></li>
+            <li><a href="#collezione">Balsamo Disciplinante</a></li>
+            <li><a href="#collezione">Maschera Ristrutturante</a></li>
+            <li><a href="#collezione">Olio Capelli Illuminante</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Esperienza</h3>
+          <ul class="footer-links">
+            <li><a href="#rituale">Il Rituale in 4 Passi</a></li>
+            <li><a href="#diagnosi">Diagnosi Capelli</a></li>
+            <li><a href="#alchimia">Chi Siamo &amp; Alchimia</a></li>
+            <li><a href="#top">Torna in cima</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Assistenza 24/7</h3>
+          <ul class="footer-links">
+            <li>Spedizione gratuita da 49€</li>
+            <li>Reso facile entro 30 giorni</li>
+            <li>Pagamenti protetti SSL</li>
+            <li>concierge@novelhaircare.it</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NOVEL HAIR CARE. Tutti i diritti riservati.</span>
+        <span>Tema Shopify OS 2.0 Ready · Made in Italy ✦</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Thumb-Zone Bar -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Azioni rapide mobile">
+    <a href="#collezione" class="btn btn--pill-outline btn--sm">Shop</a>
+    <a href="#diagnosi" class="btn btn--pill-gold btn--sm">Diagnosi</a>
+    <button class="header-cart-btn" id="mobile-bar-cart-btn" aria-label="Apri carrello">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="9" cy="21" r="1.4" />
+        <circle cx="19" cy="21" r="1.4" />
+        <path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h9.2a2 2 0 0 0 1.9-1.5L22 7H6" />
+      </svg>
+      <span class="cart-badge" id="mobile-cart-count">0</span>
+    </button>
+  </div>
+
+  <!-- Overlays, Mobile Nav, Cart Drawer, Quick-View 3D Modal -->
+  <div class="overlay-backdrop" id="overlay-backdrop"></div>
+
+  <aside class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+    <div style="display: flex; align-items: center; justify-content: space-between;">
+      <span class="brand-lockup__wordmark" style="font-size: 1.15rem; padding-left: 0;">NOVEL</span>
+      <button class="icon-btn" id="close-mobile-nav-btn" aria-label="Chiudi menu">✕</button>
+    </div>
+    <nav class="mobile-nav__links">
+      <a href="#top" class="mobile-nav-link">Home</a>
+      <a href="#collezione" class="mobile-nav-link">Shop · Categorie</a>
+      <a href="#rituale" class="mobile-nav-link">Il Rituale in 4 Passi</a>
+      <a href="#diagnosi" class="mobile-nav-link">Diagnosi Capelli</a>
+      <a href="#alchimia" class="mobile-nav-link">Chi Siamo</a>
+      <a href="#contatti" class="mobile-nav-link">Contatti</a>
+    </nav>
+    <div style="margin-top: auto;">
+      <button class="btn btn--pill-gold" style="width: 100%;" id="mobile-nav-bundle-btn">
+        Rituale Completo (-15%)
+      </button>
+    </div>
+  </aside>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrello NOVEL HAIR CARE">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Il Tuo Carrello</h2>
+      <button class="icon-btn" id="close-cart-btn" aria-label="Chiudi carrello">✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div id="shipping-meter-label">Aggiungi €49,00 per la Spedizione Gratuita</div>
+      <div class="shipping-meter__track">
+        <div class="shipping-meter__bar" id="shipping-meter-bar"></div>
+      </div>
+    </div>
+
+    <div class="cart-drawer__body" id="cart-items-container"></div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-summary-row">
+        <span style="color: var(--warm-sand-muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.14em;">
+          Subtotale
+        </span>
+        <strong id="cart-subtotal" style="font-size: 1.25rem; color: var(--champagne-shimmer);">€0,00</strong>
+      </div>
+      <button class="btn btn--pill-gold" style="width: 100%;" id="checkout-btn">
+        Procedi al Checkout
+      </button>
+    </div>
+  </aside>
+
+  <div class="modal" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+    <div class="modal__panel">
+      <button class="modal__close" id="close-modal-btn" aria-label="Chiudi anteprima 3D">✕</button>
+      <div class="modal__stage" id="qv-3d-stage" title="Trascina per ruotare l'immagine in 3D">
+        <div class="modal__3d-card" id="qv-3d-card">
+          <img id="qv-img" src="" alt="" />
+          <div class="product-card__glare" id="qv-glare" style="opacity: 0.75;"></div>
+        </div>
+        <div class="stage-hint" style="margin-top: 1rem;">
+          <span>Trascina l’immagine per ruotare in 3D</span>
+        </div>
+      </div>
+      <div class="modal__info">
+        <span class="eyebrow" id="qv-step">Passo 01</span>
+        <h3 class="section-title" id="qv-title" style="font-size: 1.85rem; margin-top: 0.2rem;">SHAMPOO</h3>
+        <p class="product-card__tagline" id="qv-tagline"></p>
+        <div style="display: flex; align-items: baseline; gap: 0.85rem;">
+          <strong id="qv-price" style="font-size: 1.4rem; color: var(--champagne-shimmer);">€34,00</strong>
+          <span id="qv-volume" style="font-size: 0.78rem; color: var(--warm-sand-subtle); letter-spacing: 0.14em; text-transform: uppercase;">250 ML</span>
+        </div>
+        <p id="qv-desc" style="font-size: 0.88rem; color: var(--warm-sand-muted);"></p>
+        <ul class="modal__bullets" id="qv-bullets"></ul>
+        <button class="btn btn--pill-gold" id="qv-add-btn" style="margin-top: auto;">
+          Aggiungi al Carrello
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

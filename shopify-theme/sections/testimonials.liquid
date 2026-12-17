@@ -1,0 +1,70 @@
+<section class="section" aria-labelledby="reviews-heading">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="section-title" id="reviews-heading">{{ section.settings.heading }}</h2>
+    </div>
+
+    <div class="reviews-track reveal">
+      {% if section.blocks.size > 0 %}
+        {% for block in section.blocks %}
+          <article class="review-card" {{ block.shopify_attributes }}>
+            <div class="review-stars" aria-label="5 stelle su 5">★★★★★</div>
+            <p class="review-quote">“{{ block.settings.quote }}”</p>
+            <div class="review-author">
+              <span class="review-author__name">{{ block.settings.author }}</span>
+              <span class="review-author__product">{{ block.settings.product_label }}</span>
+            </div>
+          </article>
+        {% endfor %}
+      {% else %}
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“La Maschera Capelli ha trasformato le mie punte decolorate in due sole applicazioni.”</p>
+          <div class="review-author">
+            <span class="review-author__name">Chiara M. · Milano</span>
+            <span class="review-author__product">Maschera Capelli</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“Uso l’Olio Capelli prima della piega in salone: brillantezza oro puro senza peso.”</p>
+          <div class="review-author">
+            <span class="review-author__name">Lorenzo R. · Roma</span>
+            <span class="review-author__product">Olio Capelli</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-quote">“Tra Shampoo e Balsamo i capelli restano disciplinati e setosi per tre giorni interi.”</p>
+          <div class="review-author">
+            <span class="review-author__name">Elena V. · Firenze</span>
+            <span class="review-author__product">Rituale Completo</span>
+          </div>
+        </article>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Recensioni Verificate",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Occhiello", "default": "Esperienze Reali · 4.9 / 5" },
+    { "type": "text", "id": "heading", "label": "Titolo", "default": "Amato dai Saloni e dalle Clienti" }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Recensione",
+      "settings": [
+        { "type": "textarea", "id": "quote", "label": "Testo Recensione" },
+        { "type": "text", "id": "author", "label": "Autore" },
+        { "type": "text", "id": "product_label", "label": "Prodotto" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Recensioni Verificate" }]
+}
+{% endschema %}

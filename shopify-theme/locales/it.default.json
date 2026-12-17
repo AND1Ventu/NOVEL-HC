@@ -1,0 +1,19 @@
+{
+  "general": {
+    "cart": {
+      "title": "Il Tuo Carrello",
+      "empty": "Il tuo carrello è ancora vuoto.",
+      "subtotal": "Subtotale",
+      "checkout": "Procedi al Checkout",
+      "add": "Aggiungi",
+      "added": "aggiunto al carrello",
+      "remove": "Rimuovi",
+      "free_shipping_unlocked": "Hai sbloccato la Spedizione Express Gratuita!",
+      "free_shipping_remaining": "Aggiungi {{ amount }} per la Spedizione Gratuita"
+    },
+    "accessibility": {
+      "skip_to_content": "Vai al contenuto principale",
+      "close": "Chiudi"
+    }
+  }
+}

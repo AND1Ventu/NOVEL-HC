@@ -1,0 +1,119 @@
+<section class="section ritual-section" id="rituale" aria-labelledby="ritual-heading">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="section-title" id="ritual-heading">{{ section.settings.heading }}</h2>
+      <p class="section-subtitle">
+        Scorri o ruota con un gesto la giostra 3D per seguire la sequenza completa di trasformazione.
+      </p>
+    </div>
+
+    <div class="ritual-layout">
+      <div class="reveal">
+        <div class="ritual-3d-viewport" id="ritual-3d-viewport">
+          <div class="ritual-3d-floor" aria-hidden="true"></div>
+          <div class="ritual-3d-ring" id="ritual-3d-ring">
+            <figure class="ritual-3d-slide" data-step="0">
+              <img src="{{ 'shampoo.webp' | asset_url }}" alt="Passo 01 — Shampoo" loading="lazy" />
+            </figure>
+            <figure class="ritual-3d-slide" data-step="1">
+              <img src="{{ 'balsamo.webp' | asset_url }}" alt="Passo 02 — Balsamo" loading="lazy" />
+            </figure>
+            <figure class="ritual-3d-slide" data-step="2">
+              <img src="{{ 'maschera.webp' | asset_url }}" alt="Passo 03 — Maschera" loading="lazy" />
+            </figure>
+            <figure class="ritual-3d-slide" data-step="3">
+              <img src="{{ 'olio.webp' | asset_url }}" alt="Passo 04 — Olio Capelli" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+
+        <div class="ritual-3d-nav">
+          <button class="circle-nav-btn" id="ritual-prev-btn" type="button" aria-label="Passo precedente">‹</button>
+          <div class="ritual-step-pills">
+            <button class="ritual-pill is-active" data-step="0" type="button">01</button>
+            <button class="ritual-pill" data-step="1" type="button">02</button>
+            <button class="ritual-pill" data-step="2" type="button">03</button>
+            <button class="ritual-pill" data-step="3" type="button">04</button>
+          </div>
+          <button class="circle-nav-btn" id="ritual-next-btn" type="button" aria-label="Passo successivo">›</button>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="ritual-steps-list">
+          <button class="ritual-step-item is-active" data-step="0" type="button">
+            <span class="ritual-step-num">01</span>
+            <div>
+              <div class="ritual-step-title">Shampoo · Detersione Dorata</div>
+              <p class="ritual-step-text">Purifica delicatamente cute e lunghezze risvegliando la brillantezza.</p>
+            </div>
+            <span class="ritual-step-time">2 min</span>
+          </button>
+          <button class="ritual-step-item" data-step="1" type="button">
+            <span class="ritual-step-num">02</span>
+            <div>
+              <div class="ritual-step-title">Balsamo · Setosità Istantanea</div>
+              <p class="ritual-step-text">Sigilla le cuticole ed elimina il crespo senza appesantire.</p>
+            </div>
+            <span class="ritual-step-time">3 min</span>
+          </button>
+          <button class="ritual-step-item" data-step="2" type="button">
+            <span class="ritual-step-num">03</span>
+            <div>
+              <div class="ritual-step-title">Maschera · Riparazione Profonda</div>
+              <p class="ritual-step-text">Impacco intensivo alla cheratina biomimetica per fibra rigenerata.</p>
+            </div>
+            <span class="ritual-step-time">5–10 min</span>
+          </button>
+          <button class="ritual-step-item" data-step="3" type="button">
+            <span class="ritual-step-num">04</span>
+            <div>
+              <div class="ritual-step-title">Olio Capelli · Luce a Specchio</div>
+              <p class="ritual-step-text">Termoprotettore 230°C dal tocco asciutto per lucentezza regale.</p>
+            </div>
+            <span class="ritual-step-time">Finish</span>
+          </button>
+        </div>
+
+        <div class="ritual-bundle">
+          <div>
+            <span class="ritual-bundle__label">Offerta Esclusiva · Spedizione Gratuita</span>
+            <h3 class="ritual-bundle__title">{{ section.settings.bundle_title }}</h3>
+            <div class="ritual-bundle__prices">
+              <span class="price-current">{{ section.settings.bundle_price }}</span>
+              <span class="price-compare">{{ section.settings.bundle_compare }}</span>
+              <span class="price-save">-15%</span>
+            </div>
+          </div>
+          {% if section.settings.bundle_product != blank %}
+            <button
+              class="btn btn--pill-gold"
+              type="button"
+              data-shopify-add="{{ section.settings.bundle_product.selected_or_first_available_variant.id }}"
+            >
+              Aggiungi il Rituale
+            </button>
+          {% else %}
+            <a href="{{ routes.all_products_collection_url }}" class="btn btn--pill-gold">Scopri il Kit</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rituale 3D in 4 Passi",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Occhiello", "default": "Esperienza da Salone a Casa" },
+    { "type": "text", "id": "heading", "label": "Titolo", "default": "Il Rituale NOVEL in 4 Passi" },
+    { "type": "product", "id": "bundle_product", "label": "Prodotto Kit Completo" },
+    { "type": "text", "id": "bundle_title", "label": "Titolo Kit", "default": "Il Rituale Completo (4 Prodotti)" },
+    { "type": "text", "id": "bundle_price", "label": "Prezzo Kit", "default": "€144,50" },
+    { "type": "text", "id": "bundle_compare", "label": "Prezzo Barrato", "default": "€170,00" }
+  ],
+  "presets": [{ "name": "Rituale 3D in 4 Passi" }]
+}
+{% endschema %}

@@ -1,0 +1,36 @@
+<aside class="cart-drawer" id="cart-drawer" aria-label="{{ 'general.cart.title' | t }}">
+  <div class="cart-drawer__header">
+    <h2 class="cart-drawer__title">{{ 'general.cart.title' | t }}</h2>
+    <button class="icon-btn" id="close-cart-btn" type="button" aria-label="{{ 'general.accessibility.close' | t }}">✕</button>
+  </div>
+
+  <div class="shipping-meter">
+    <div id="shipping-meter-label">
+      Aggiungi €{{ settings.free_shipping_threshold | default: 49 }},00 per la Spedizione Gratuita
+    </div>
+    <div class="shipping-meter__track">
+      <div class="shipping-meter__bar" id="shipping-meter-bar"></div>
+    </div>
+  </div>
+
+  <div class="cart-drawer__body" id="cart-items-container"></div>
+
+  <div class="cart-drawer__footer">
+    <div class="cart-summary-row">
+      <span style="color: var(--warm-sand-muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.14em;">
+        {{ 'general.cart.subtotal' | t }}
+      </span>
+      <strong id="cart-subtotal" style="font-size: 1.25rem; color: var(--champagne-shimmer);">{{ cart.total_price | money }}</strong>
+    </div>
+    <a href="/checkout" class="btn btn--pill-gold" style="width: 100%;" id="checkout-btn">
+      {{ 'general.cart.checkout' | t }}
+    </a>
+  </div>
+</aside>
+
+{% schema %}
+{
+  "name": "Carrello Ajax Drawer",
+  "settings": []
+}
+{% endschema %}
